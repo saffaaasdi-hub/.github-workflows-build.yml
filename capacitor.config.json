@@ -1,0 +1,7 @@
+{
+  "appId": "com.safa.iptv",
+  "appName": "IPTV صفاء",
+  "webDir": "www",
+  "server": { "androidScheme": "http", "cleartext": true },
+  "android": { "allowMixedContent": true }
+}
